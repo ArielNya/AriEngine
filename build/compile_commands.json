@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/ariel/Documentos/AriEngine/build",
+  "command": "/usr/bin/cc  -I/home/ariel/Documentos/AriEngine/include  -o CMakeFiles/AriEngine.dir/src/glad.c.o -c /home/ariel/Documentos/AriEngine/src/glad.c",
+  "file": "/home/ariel/Documentos/AriEngine/src/glad.c",
+  "output": "CMakeFiles/AriEngine.dir/src/glad.c.o"
+},
+{
+  "directory": "/home/ariel/Documentos/AriEngine/build",
+  "command": "/usr/bin/c++  -I/home/ariel/Documentos/AriEngine/include -std=gnu++20 -o CMakeFiles/AriEngine.dir/src/main.cpp.o -c /home/ariel/Documentos/AriEngine/src/main.cpp",
+  "file": "/home/ariel/Documentos/AriEngine/src/main.cpp",
+  "output": "CMakeFiles/AriEngine.dir/src/main.cpp.o"
+}
+]

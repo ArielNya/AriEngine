@@ -1,0 +1,3 @@
+/home/ariel/Documentos/AriEngine/build/CMakeFiles/AriEngine.dir
+/home/ariel/Documentos/AriEngine/build/CMakeFiles/edit_cache.dir
+/home/ariel/Documentos/AriEngine/build/CMakeFiles/rebuild_cache.dir

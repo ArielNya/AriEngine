@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/AriEngine.dir/link.d CMakeFiles/AriEngine.dir/src/glad.c.o CMakeFiles/AriEngine.dir/src/main.cpp.o -o AriEngine  /usr/lib/libglfw.so.3.5 -ldl -lm /usr/lib/libGLX.so /usr/lib/libOpenGL.so
