@@ -193,6 +193,7 @@ CMakeFiles/AriEngine.dir/src/main.cpp.o: /home/ariel/Documentos/AriEngine/src/ma
   /usr/include/c++/16/bits/basic_string.tcc \
   /usr/include/c++/16/bits/char_traits.h \
   /usr/include/c++/16/bits/charconv.h \
+  /usr/include/c++/16/bits/codecvt.h \
   /usr/include/c++/16/bits/concept_check.h \
   /usr/include/c++/16/bits/cpp_type_traits.h \
   /usr/include/c++/16/bits/cxxabi_forced.h \
@@ -201,6 +202,7 @@ CMakeFiles/AriEngine.dir/src/main.cpp.o: /home/ariel/Documentos/AriEngine/src/ma
   /usr/include/c++/16/bits/exception.h \
   /usr/include/c++/16/bits/exception_defines.h \
   /usr/include/c++/16/bits/exception_ptr.h \
+  /usr/include/c++/16/bits/fstream.tcc \
   /usr/include/c++/16/bits/functexcept.h \
   /usr/include/c++/16/bits/functional_hash.h \
   /usr/include/c++/16/bits/hash_bytes.h \
@@ -233,6 +235,7 @@ CMakeFiles/AriEngine.dir/src/main.cpp.o: /home/ariel/Documentos/AriEngine/src/ma
   /usr/include/c++/16/bits/ranges_cmp.h \
   /usr/include/c++/16/bits/ranges_util.h \
   /usr/include/c++/16/bits/requires_hosted.h \
+  /usr/include/c++/16/bits/sstream.tcc \
   /usr/include/c++/16/bits/std_abs.h \
   /usr/include/c++/16/bits/stdexcept_except.h \
   /usr/include/c++/16/bits/stdexcept_throw.h \
@@ -270,6 +273,7 @@ CMakeFiles/AriEngine.dir/src/main.cpp.o: /home/ariel/Documentos/AriEngine/src/ma
   /usr/include/c++/16/ext/numeric_traits.h \
   /usr/include/c++/16/ext/string_conversions.h \
   /usr/include/c++/16/ext/type_traits.h \
+  /usr/include/c++/16/fstream \
   /usr/include/c++/16/initializer_list \
   /usr/include/c++/16/ios \
   /usr/include/c++/16/iosfwd \
@@ -280,6 +284,7 @@ CMakeFiles/AriEngine.dir/src/main.cpp.o: /home/ariel/Documentos/AriEngine/src/ma
   /usr/include/c++/16/numbers \
   /usr/include/c++/16/ostream \
   /usr/include/c++/16/pstl/pstl_config.h \
+  /usr/include/c++/16/sstream \
   /usr/include/c++/16/stdexcept \
   /usr/include/c++/16/streambuf \
   /usr/include/c++/16/string \
@@ -289,8 +294,10 @@ CMakeFiles/AriEngine.dir/src/main.cpp.o: /home/ariel/Documentos/AriEngine/src/ma
   /usr/include/c++/16/type_traits \
   /usr/include/c++/16/typeinfo \
   /usr/include/c++/16/x86_64-pc-linux-gnu/bits/atomic_word.h \
+  /usr/include/c++/16/x86_64-pc-linux-gnu/bits/basic_file.h \
   /usr/include/c++/16/x86_64-pc-linux-gnu/bits/c++allocator.h \
   /usr/include/c++/16/x86_64-pc-linux-gnu/bits/c++config.h \
+  /usr/include/c++/16/x86_64-pc-linux-gnu/bits/c++io.h \
   /usr/include/c++/16/x86_64-pc-linux-gnu/bits/c++locale.h \
   /usr/include/c++/16/x86_64-pc-linux-gnu/bits/cpu_defines.h \
   /usr/include/c++/16/x86_64-pc-linux-gnu/bits/ctype_base.h \
@@ -339,6 +346,12 @@ CMakeFiles/AriEngine.dir/src/main.cpp.o: /home/ariel/Documentos/AriEngine/src/ma
 /usr/include/wctype.h:
 
 /usr/include/sched.h:
+
+/usr/include/locale.h:
+
+/usr/include/linux/types.h:
+
+/usr/include/linux/stddef.h:
 
 /usr/include/bits/types/__mbstate_t.h:
 
@@ -410,6 +423,10 @@ CMakeFiles/AriEngine.dir/src/main.cpp.o:
 
 /usr/lib/libX11.so.6:
 
+/usr/include/linux/posix_types.h:
+
+/usr/include/bits/types/FILE.h:
+
 /usr/lib32/libX11.so.6:
 
 /usr/lib/libm.so.6:
@@ -427,6 +444,10 @@ CMakeFiles/AriEngine.dir/src/main.cpp.o:
 /usr/lib/libmvec.so.1:
 
 /usr/include/dlfcn.h:
+
+/usr/include/pthread.h:
+
+/usr/include/c++/16/compare:
 
 /usr/include/asm-generic/int-ll64.h:
 
@@ -624,6 +645,8 @@ CMakeFiles/AriEngine.dir/src/glad.c.o:
 
 /home/ariel/Documentos/AriEngine/src/glad.c:
 
+/usr/include/c++/16/fstream:
+
 /usr/include/c++/16/bits/version.h:
 
 /usr/include/bits/time64.h:
@@ -690,6 +713,8 @@ CMakeFiles/AriEngine.dir/src/glad.c.o:
 
 /usr/include/c++/16/bits/char_traits.h:
 
+/usr/include/c++/16/bits/codecvt.h:
+
 /usr/include/c++/16/bits/concept_check.h:
 
 /usr/include/c++/16/bits/cpp_type_traits.h:
@@ -705,6 +730,8 @@ CMakeFiles/AriEngine.dir/src/glad.c.o:
 /usr/include/c++/16/bits/utility.h:
 
 /usr/include/c++/16/bits/exception_defines.h:
+
+/usr/include/c++/16/bits/fstream.tcc:
 
 /usr/include/c++/16/bits/functexcept.h:
 
@@ -746,6 +773,8 @@ CMakeFiles/AriEngine.dir/src/glad.c.o:
 
 /usr/include/c++/16/bits/uses_allocator_args.h:
 
+/usr/include/c++/16/bits/sstream.tcc:
+
 /usr/include/c++/16/bits/stl_function.h:
 
 /usr/include/c++/16/ext/numeric_traits.h:
@@ -755,8 +784,6 @@ CMakeFiles/AriEngine.dir/src/glad.c.o:
 /usr/include/c++/16/bits/stl_algobase.h:
 
 /usr/include/c++/16/bits/stl_iterator_base_funcs.h:
-
-/usr/include/c++/16/bits/stl_iterator_base_types.h:
 
 /usr/include/c++/16/bits/streambuf.tcc:
 
@@ -770,8 +797,6 @@ CMakeFiles/AriEngine.dir/src/glad.c.o:
 
 /usr/include/c++/16/bits/stringfwd.h:
 
-/usr/include/linux/stddef.h:
-
 /usr/include/asm-generic/posix_types.h:
 
 /usr/include/c++/16/bits/uses_allocator.h:
@@ -783,6 +808,10 @@ CMakeFiles/AriEngine.dir/src/glad.c.o:
 /usr/include/c++/16/concepts:
 
 /usr/include/c++/16/cstddef:
+
+/usr/include/linux/sched/types.h:
+
+/usr/include/c++/16/cwchar:
 
 /usr/include/c++/16/type_traits:
 
@@ -816,11 +845,23 @@ CMakeFiles/AriEngine.dir/src/glad.c.o:
 
 /usr/include/c++/16/ostream:
 
+/usr/include/c++/16/sstream:
+
 /usr/include/c++/16/typeinfo:
 
 /usr/include/c++/16/x86_64-pc-linux-gnu/bits/atomic_word.h:
 
+/usr/include/c++/16/bits/stl_iterator_base_types.h:
+
+/usr/include/c++/16/x86_64-pc-linux-gnu/bits/basic_file.h:
+
 /usr/include/c++/16/x86_64-pc-linux-gnu/bits/c++allocator.h:
+
+/usr/include/linux/errno.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/libatomic_asneeded.so:
+
+/usr/include/c++/16/x86_64-pc-linux-gnu/bits/c++io.h:
 
 /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdarg.h:
 
@@ -832,24 +873,4 @@ CMakeFiles/AriEngine.dir/src/glad.c.o:
 
 /usr/include/c++/16/x86_64-pc-linux-gnu/bits/os_defines.h:
 
-/usr/include/linux/types.h:
-
 /usr/include/errno.h:
-
-/usr/lib/gcc/x86_64-pc-linux-gnu/16/libatomic_asneeded.so:
-
-/usr/include/linux/errno.h:
-
-/usr/include/bits/types/FILE.h:
-
-/usr/include/linux/posix_types.h:
-
-/usr/include/c++/16/cwchar:
-
-/usr/include/linux/sched/types.h:
-
-/usr/include/locale.h:
-
-/usr/include/c++/16/compare:
-
-/usr/include/pthread.h:
