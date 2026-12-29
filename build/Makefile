@@ -137,6 +137,30 @@ test_prep/all: cmake_check_build_system
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_prep/all
 .PHONY : test_prep/all
 
+src/ebo.o: src/ebo.cpp.o
+.PHONY : src/ebo.o
+
+# target to build an object file
+src/ebo.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AriEngine.dir/build.make CMakeFiles/AriEngine.dir/src/ebo.cpp.o
+.PHONY : src/ebo.cpp.o
+
+src/ebo.i: src/ebo.cpp.i
+.PHONY : src/ebo.i
+
+# target to preprocess a source file
+src/ebo.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AriEngine.dir/build.make CMakeFiles/AriEngine.dir/src/ebo.cpp.i
+.PHONY : src/ebo.cpp.i
+
+src/ebo.s: src/ebo.cpp.s
+.PHONY : src/ebo.s
+
+# target to generate assembly for a file
+src/ebo.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AriEngine.dir/build.make CMakeFiles/AriEngine.dir/src/ebo.cpp.s
+.PHONY : src/ebo.cpp.s
+
 src/glad.o: src/glad.c.o
 .PHONY : src/glad.o
 
@@ -185,6 +209,78 @@ src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/AriEngine.dir/build.make CMakeFiles/AriEngine.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
+src/shaderClass.o: src/shaderClass.cpp.o
+.PHONY : src/shaderClass.o
+
+# target to build an object file
+src/shaderClass.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AriEngine.dir/build.make CMakeFiles/AriEngine.dir/src/shaderClass.cpp.o
+.PHONY : src/shaderClass.cpp.o
+
+src/shaderClass.i: src/shaderClass.cpp.i
+.PHONY : src/shaderClass.i
+
+# target to preprocess a source file
+src/shaderClass.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AriEngine.dir/build.make CMakeFiles/AriEngine.dir/src/shaderClass.cpp.i
+.PHONY : src/shaderClass.cpp.i
+
+src/shaderClass.s: src/shaderClass.cpp.s
+.PHONY : src/shaderClass.s
+
+# target to generate assembly for a file
+src/shaderClass.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AriEngine.dir/build.make CMakeFiles/AriEngine.dir/src/shaderClass.cpp.s
+.PHONY : src/shaderClass.cpp.s
+
+src/vao.o: src/vao.cpp.o
+.PHONY : src/vao.o
+
+# target to build an object file
+src/vao.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AriEngine.dir/build.make CMakeFiles/AriEngine.dir/src/vao.cpp.o
+.PHONY : src/vao.cpp.o
+
+src/vao.i: src/vao.cpp.i
+.PHONY : src/vao.i
+
+# target to preprocess a source file
+src/vao.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AriEngine.dir/build.make CMakeFiles/AriEngine.dir/src/vao.cpp.i
+.PHONY : src/vao.cpp.i
+
+src/vao.s: src/vao.cpp.s
+.PHONY : src/vao.s
+
+# target to generate assembly for a file
+src/vao.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AriEngine.dir/build.make CMakeFiles/AriEngine.dir/src/vao.cpp.s
+.PHONY : src/vao.cpp.s
+
+src/vbo.o: src/vbo.cpp.o
+.PHONY : src/vbo.o
+
+# target to build an object file
+src/vbo.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AriEngine.dir/build.make CMakeFiles/AriEngine.dir/src/vbo.cpp.o
+.PHONY : src/vbo.cpp.o
+
+src/vbo.i: src/vbo.cpp.i
+.PHONY : src/vbo.i
+
+# target to preprocess a source file
+src/vbo.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AriEngine.dir/build.make CMakeFiles/AriEngine.dir/src/vbo.cpp.i
+.PHONY : src/vbo.cpp.i
+
+src/vbo.s: src/vbo.cpp.s
+.PHONY : src/vbo.s
+
+# target to generate assembly for a file
+src/vbo.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/AriEngine.dir/build.make CMakeFiles/AriEngine.dir/src/vbo.cpp.s
+.PHONY : src/vbo.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -194,12 +290,24 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... AriEngine"
+	@echo "... src/ebo.o"
+	@echo "... src/ebo.i"
+	@echo "... src/ebo.s"
 	@echo "... src/glad.o"
 	@echo "... src/glad.i"
 	@echo "... src/glad.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
+	@echo "... src/shaderClass.o"
+	@echo "... src/shaderClass.i"
+	@echo "... src/shaderClass.s"
+	@echo "... src/vao.o"
+	@echo "... src/vao.i"
+	@echo "... src/vao.s"
+	@echo "... src/vbo.o"
+	@echo "... src/vbo.i"
+	@echo "... src/vbo.s"
 .PHONY : help
 
 

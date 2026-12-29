@@ -9,7 +9,11 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/ariel/Documentos/AriEngine/src/glad.c" "CMakeFiles/AriEngine.dir/src/glad.c.o" "gcc" "CMakeFiles/AriEngine.dir/src/glad.c.o.d"
+  "/home/ariel/Documentos/AriEngine/src/ebo.cpp" "CMakeFiles/AriEngine.dir/src/ebo.cpp.o" "gcc" "CMakeFiles/AriEngine.dir/src/ebo.cpp.o.d"
   "/home/ariel/Documentos/AriEngine/src/main.cpp" "CMakeFiles/AriEngine.dir/src/main.cpp.o" "gcc" "CMakeFiles/AriEngine.dir/src/main.cpp.o.d"
+  "/home/ariel/Documentos/AriEngine/src/shaderClass.cpp" "CMakeFiles/AriEngine.dir/src/shaderClass.cpp.o" "gcc" "CMakeFiles/AriEngine.dir/src/shaderClass.cpp.o.d"
+  "/home/ariel/Documentos/AriEngine/src/vao.cpp" "CMakeFiles/AriEngine.dir/src/vao.cpp.o" "gcc" "CMakeFiles/AriEngine.dir/src/vao.cpp.o.d"
+  "/home/ariel/Documentos/AriEngine/src/vbo.cpp" "CMakeFiles/AriEngine.dir/src/vbo.cpp.o" "gcc" "CMakeFiles/AriEngine.dir/src/vbo.cpp.o.d"
   "" "AriEngine" "gcc" "CMakeFiles/AriEngine.dir/link.d"
   )
 

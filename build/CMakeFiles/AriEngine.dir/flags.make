@@ -3,13 +3,13 @@
 
 # compile C with /usr/bin/cc
 # compile CXX with /usr/bin/c++
-C_DEFINES = 
+C_DEFINES = -DSHADER_DIR=\"/home/ariel/Documentos/AriEngine/src/\"
 
 C_INCLUDES = -I/home/ariel/Documentos/AriEngine/include
 
 C_FLAGS = 
 
-CXX_DEFINES = 
+CXX_DEFINES = -DSHADER_DIR=\"/home/ariel/Documentos/AriEngine/src/\"
 
 CXX_INCLUDES = -I/home/ariel/Documentos/AriEngine/include
 

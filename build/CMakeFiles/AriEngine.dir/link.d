@@ -2,8 +2,12 @@ AriEngine: \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o \
+  CMakeFiles/AriEngine.dir/src/ebo.cpp.o \
   CMakeFiles/AriEngine.dir/src/glad.c.o \
   CMakeFiles/AriEngine.dir/src/main.cpp.o \
+  CMakeFiles/AriEngine.dir/src/shaderClass.cpp.o \
+  CMakeFiles/AriEngine.dir/src/vao.cpp.o \
+  CMakeFiles/AriEngine.dir/src/vbo.cpp.o \
   /usr/lib/libglfw.so.3.5 \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/libdl.a \
   /usr/lib/libGLX.so \
@@ -56,9 +60,17 @@ AriEngine: \
 
 /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o:
 
+CMakeFiles/AriEngine.dir/src/ebo.cpp.o:
+
 CMakeFiles/AriEngine.dir/src/glad.c.o:
 
 CMakeFiles/AriEngine.dir/src/main.cpp.o:
+
+CMakeFiles/AriEngine.dir/src/shaderClass.cpp.o:
+
+CMakeFiles/AriEngine.dir/src/vao.cpp.o:
+
+CMakeFiles/AriEngine.dir/src/vbo.cpp.o:
 
 /usr/lib/libglfw.so.3.5:
 

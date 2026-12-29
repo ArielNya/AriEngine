@@ -23,12 +23,7 @@ file(GLOB_RECURSE SOURCES
 # 3. Define the executable
 add_executable(${PROJECT_NAME} ${SOURCES})
 
-add_custom_command(TARGET AriEngine POST_BUILD
-    COMMAND ${CMAKE_COMMAND} -E copy_if_different
-    "${CMAKE_SOURCE_DIR}/src/fragment.glsl"
-    "$<TARGET_FILE_DIR:AriEngine>/fragment.glsl"
-)
-
+target_compile_definitions(${PROJECT_NAME} PRIVATE SHADER_DIR="${CMAKE_SOURCE_DIR}/src/")
 
 # 4. Point to your header files (glad, KHR, and your own headers)
 target_include_directories(${PROJECT_NAME} PRIVATE include)
