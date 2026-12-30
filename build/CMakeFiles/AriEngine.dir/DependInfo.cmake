@@ -12,6 +12,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/ariel/Documentos/AriEngine/src/ebo.cpp" "CMakeFiles/AriEngine.dir/src/ebo.cpp.o" "gcc" "CMakeFiles/AriEngine.dir/src/ebo.cpp.o.d"
   "/home/ariel/Documentos/AriEngine/src/main.cpp" "CMakeFiles/AriEngine.dir/src/main.cpp.o" "gcc" "CMakeFiles/AriEngine.dir/src/main.cpp.o.d"
   "/home/ariel/Documentos/AriEngine/src/shaderClass.cpp" "CMakeFiles/AriEngine.dir/src/shaderClass.cpp.o" "gcc" "CMakeFiles/AriEngine.dir/src/shaderClass.cpp.o.d"
+  "/home/ariel/Documentos/AriEngine/src/stb_image.cpp" "CMakeFiles/AriEngine.dir/src/stb_image.cpp.o" "gcc" "CMakeFiles/AriEngine.dir/src/stb_image.cpp.o.d"
   "/home/ariel/Documentos/AriEngine/src/vao.cpp" "CMakeFiles/AriEngine.dir/src/vao.cpp.o" "gcc" "CMakeFiles/AriEngine.dir/src/vao.cpp.o.d"
   "/home/ariel/Documentos/AriEngine/src/vbo.cpp" "CMakeFiles/AriEngine.dir/src/vbo.cpp.o" "gcc" "CMakeFiles/AriEngine.dir/src/vbo.cpp.o.d"
   "" "AriEngine" "gcc" "CMakeFiles/AriEngine.dir/link.d"

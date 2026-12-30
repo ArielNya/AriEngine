@@ -10,6 +10,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/AriEngine.dir/src/main.cpp.o.d"
   "CMakeFiles/AriEngine.dir/src/shaderClass.cpp.o"
   "CMakeFiles/AriEngine.dir/src/shaderClass.cpp.o.d"
+  "CMakeFiles/AriEngine.dir/src/stb_image.cpp.o"
+  "CMakeFiles/AriEngine.dir/src/stb_image.cpp.o.d"
   "CMakeFiles/AriEngine.dir/src/vao.cpp.o"
   "CMakeFiles/AriEngine.dir/src/vao.cpp.o.d"
   "CMakeFiles/AriEngine.dir/src/vbo.cpp.o"

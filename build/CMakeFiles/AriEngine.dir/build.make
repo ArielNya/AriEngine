@@ -128,10 +128,24 @@ CMakeFiles/AriEngine.dir/src/shaderClass.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/AriEngine.dir/src/shaderClass.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ariel/Documentos/AriEngine/src/shaderClass.cpp -o CMakeFiles/AriEngine.dir/src/shaderClass.cpp.s
 
+CMakeFiles/AriEngine.dir/src/stb_image.cpp.o: CMakeFiles/AriEngine.dir/flags.make
+CMakeFiles/AriEngine.dir/src/stb_image.cpp.o: /home/ariel/Documentos/AriEngine/src/stb_image.cpp
+CMakeFiles/AriEngine.dir/src/stb_image.cpp.o: CMakeFiles/AriEngine.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ariel/Documentos/AriEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/AriEngine.dir/src/stb_image.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AriEngine.dir/src/stb_image.cpp.o -MF CMakeFiles/AriEngine.dir/src/stb_image.cpp.o.d -o CMakeFiles/AriEngine.dir/src/stb_image.cpp.o -c /home/ariel/Documentos/AriEngine/src/stb_image.cpp
+
+CMakeFiles/AriEngine.dir/src/stb_image.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/AriEngine.dir/src/stb_image.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ariel/Documentos/AriEngine/src/stb_image.cpp > CMakeFiles/AriEngine.dir/src/stb_image.cpp.i
+
+CMakeFiles/AriEngine.dir/src/stb_image.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/AriEngine.dir/src/stb_image.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ariel/Documentos/AriEngine/src/stb_image.cpp -o CMakeFiles/AriEngine.dir/src/stb_image.cpp.s
+
 CMakeFiles/AriEngine.dir/src/vao.cpp.o: CMakeFiles/AriEngine.dir/flags.make
 CMakeFiles/AriEngine.dir/src/vao.cpp.o: /home/ariel/Documentos/AriEngine/src/vao.cpp
 CMakeFiles/AriEngine.dir/src/vao.cpp.o: CMakeFiles/AriEngine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ariel/Documentos/AriEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/AriEngine.dir/src/vao.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ariel/Documentos/AriEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/AriEngine.dir/src/vao.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AriEngine.dir/src/vao.cpp.o -MF CMakeFiles/AriEngine.dir/src/vao.cpp.o.d -o CMakeFiles/AriEngine.dir/src/vao.cpp.o -c /home/ariel/Documentos/AriEngine/src/vao.cpp
 
 CMakeFiles/AriEngine.dir/src/vao.cpp.i: cmake_force
@@ -145,7 +159,7 @@ CMakeFiles/AriEngine.dir/src/vao.cpp.s: cmake_force
 CMakeFiles/AriEngine.dir/src/vbo.cpp.o: CMakeFiles/AriEngine.dir/flags.make
 CMakeFiles/AriEngine.dir/src/vbo.cpp.o: /home/ariel/Documentos/AriEngine/src/vbo.cpp
 CMakeFiles/AriEngine.dir/src/vbo.cpp.o: CMakeFiles/AriEngine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ariel/Documentos/AriEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/AriEngine.dir/src/vbo.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ariel/Documentos/AriEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/AriEngine.dir/src/vbo.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/AriEngine.dir/src/vbo.cpp.o -MF CMakeFiles/AriEngine.dir/src/vbo.cpp.o.d -o CMakeFiles/AriEngine.dir/src/vbo.cpp.o -c /home/ariel/Documentos/AriEngine/src/vbo.cpp
 
 CMakeFiles/AriEngine.dir/src/vbo.cpp.i: cmake_force
@@ -162,6 +176,7 @@ AriEngine_OBJECTS = \
 "CMakeFiles/AriEngine.dir/src/glad.c.o" \
 "CMakeFiles/AriEngine.dir/src/main.cpp.o" \
 "CMakeFiles/AriEngine.dir/src/shaderClass.cpp.o" \
+"CMakeFiles/AriEngine.dir/src/stb_image.cpp.o" \
 "CMakeFiles/AriEngine.dir/src/vao.cpp.o" \
 "CMakeFiles/AriEngine.dir/src/vbo.cpp.o"
 
@@ -172,6 +187,7 @@ AriEngine: CMakeFiles/AriEngine.dir/src/ebo.cpp.o
 AriEngine: CMakeFiles/AriEngine.dir/src/glad.c.o
 AriEngine: CMakeFiles/AriEngine.dir/src/main.cpp.o
 AriEngine: CMakeFiles/AriEngine.dir/src/shaderClass.cpp.o
+AriEngine: CMakeFiles/AriEngine.dir/src/stb_image.cpp.o
 AriEngine: CMakeFiles/AriEngine.dir/src/vao.cpp.o
 AriEngine: CMakeFiles/AriEngine.dir/src/vbo.cpp.o
 AriEngine: CMakeFiles/AriEngine.dir/build.make
@@ -180,7 +196,7 @@ AriEngine: /usr/lib/libglfw.so.3.5
 AriEngine: /usr/lib/libGLX.so
 AriEngine: /usr/lib/libOpenGL.so
 AriEngine: CMakeFiles/AriEngine.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ariel/Documentos/AriEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Linking CXX executable AriEngine"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ariel/Documentos/AriEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Linking CXX executable AriEngine"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/AriEngine.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

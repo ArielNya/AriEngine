@@ -166,6 +166,8 @@ CMakeFiles/AriEngine.dir/src/main.cpp.o: \
  /usr/include/c++/16/bits/ostream_print.h \
  /usr/include/c++/16/bits/ostream.tcc /usr/include/c++/16/istream \
  /usr/include/c++/16/bits/istream.tcc \
+ /home/ariel/Documentos/AriEngine/include/stb/stb_image.h \
+ /usr/include/c++/16/stdlib.h \
  /home/ariel/Documentos/AriEngine/include/shaderClass.hpp \
  /usr/include/c++/16/fstream /usr/include/c++/16/bits/codecvt.h \
  /usr/include/c++/16/x86_64-pc-linux-gnu/bits/basic_file.h \

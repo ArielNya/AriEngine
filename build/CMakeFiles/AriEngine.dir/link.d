@@ -6,6 +6,7 @@ AriEngine: \
   CMakeFiles/AriEngine.dir/src/glad.c.o \
   CMakeFiles/AriEngine.dir/src/main.cpp.o \
   CMakeFiles/AriEngine.dir/src/shaderClass.cpp.o \
+  CMakeFiles/AriEngine.dir/src/stb_image.cpp.o \
   CMakeFiles/AriEngine.dir/src/vao.cpp.o \
   CMakeFiles/AriEngine.dir/src/vbo.cpp.o \
   /usr/lib/libglfw.so.3.5 \
@@ -67,6 +68,8 @@ CMakeFiles/AriEngine.dir/src/glad.c.o:
 CMakeFiles/AriEngine.dir/src/main.cpp.o:
 
 CMakeFiles/AriEngine.dir/src/shaderClass.cpp.o:
+
+CMakeFiles/AriEngine.dir/src/stb_image.cpp.o:
 
 CMakeFiles/AriEngine.dir/src/vao.cpp.o:
 

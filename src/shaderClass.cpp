@@ -1,4 +1,5 @@
 #include "shaderClass.hpp"
+#include <iostream>
 
 std::string getShaderFile(const char* path){
   std::ifstream in (path, std::ios::binary);
@@ -29,11 +30,15 @@ Shader::Shader(const char* vertexFile, const char* fragFile){
   glShaderSource(vertexShader, 1, &vertexSource, NULL);
   glCompileShader(vertexShader);
 
+  compileError(vertexShader, "VERTEX");
+
 
   //Fragment Shader
   GLuint fragmentShader = glCreateShader(GL_FRAGMENT_SHADER);
   glShaderSource(fragmentShader, 1, &fragSource, NULL);
   glCompileShader(fragmentShader);
+
+  compileError(fragmentShader, "FRAGMENT");
 
 
   //Shader Program
@@ -41,6 +46,9 @@ Shader::Shader(const char* vertexFile, const char* fragFile){
   glAttachShader(ID, fragmentShader);
 
   glLinkProgram(ID);
+
+  compileError(ID, "PROGRAM");
+
   glDeleteShader(vertexShader);
   glDeleteShader(fragmentShader);
 }
@@ -51,4 +59,22 @@ void Shader::Activate(){
 
 void Shader::Delete(){
   glDeleteProgram(ID);
+}
+
+void Shader::compileError(unsigned int shader, const char* type){
+  GLint hasCompiled;
+  char log[1024];
+  if(type!="PROGRAM"){
+    glGetShaderiv(shader, GL_COMPILE_STATUS, &hasCompiled);
+    if(hasCompiled==GL_FALSE){
+      glGetShaderInfoLog(shader, 1024, NULL, log);
+      std::cout << "SHADER_COMPILATION_ERROR for:"<<type<<"\n"<<std::endl;
+    }
+  }else{
+    glGetProgramiv(shader, GL_COMPILE_STATUS, &hasCompiled);
+    if(hasCompiled == GL_FALSE){
+      glGetProgramInfoLog(shader, 1024, NULL, log);
+      std::cout<<"SHADER_LINKING_ERROR for:"<<type<<"\n"<<std::endl;
+    }
+  }
 }
